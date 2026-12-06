@@ -46,9 +46,8 @@ Currently leading **Phase 8 — final model training** for SIH26142, a trustwort
 
 <div align="center">
 
-![Supriyo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Supriyo247&show_icons=true&hide_border=true&bg_color=0A0A0B&title_color=C8102E&text_color=EDEDED&icon_color=C9A227&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Supriyo247&layout=compact&hide_border=true&bg_color=0A0A0B&title_color=C8102E&text_color=EDEDED&langs_count=6)
+![Supriyo's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Supriyo247&theme=dark)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Supriyo247&theme=dark)
 
 </div>
 
@@ -66,8 +65,8 @@ Currently leading **Phase 8 — final model training** for SIH26142, a trustwort
 
 **Let's build something reliable.**
 
-[GitHub](https://github.com/Supriyo247) · [LinkedIn](https://www.linkedin.com/in/supriyo-tandi/)
+[GitHub](https://github.com/Supriyo247) · [LinkedIn — add your link here] · [Portfolio — add your link here]
 
-
+<sub>Matte dark — Gotham at night, Hell's Kitchen discipline. Batman builds in the dark. Daredevil never misses.</sub>
 
 </div>
