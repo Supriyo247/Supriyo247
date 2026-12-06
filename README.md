@@ -65,8 +65,7 @@ Currently leading **Phase 8 — final model training** for SIH26142, a trustwort
 
 **Let's build something reliable.**
 
-[GitHub](https://github.com/Supriyo247) · [LinkedIn — add your link here] · [Portfolio — add your link here]
+[GitHub](https://github.com/Supriyo247) · [LinkedIn](https://www.linkedin.com/in/supriyo-tandi/)
 
-<sub>Matte dark — Gotham at night, Hell's Kitchen discipline. Batman builds in the dark. Daredevil never misses.</sub>
 
 </div>
