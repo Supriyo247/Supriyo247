@@ -1,12 +1,14 @@
 <div align="center">
 
-![Supriyo Tandi — Matte Dark Banner](banner.svg)
+![Supriyo Tandi — Software Development Engineer](banner.svg)
 
-# Supriyo Tandi
+![Software Development Engineer](https://img.shields.io/badge/Software_Development_Engineer-0A0A0B?style=flat-square)
+![Open to SDE Internships](https://img.shields.io/badge/Open_to-SDE_Internships-C8102E?style=flat-square)
+![Jalandhar, Punjab, India](https://img.shields.io/badge/Jalandhar-Punjab%2C_India-1A1A1C?style=flat-square)
 
-**Software Development Engineer — building reliable systems, from databases to ML-powered products.**
+**Building reliable systems — backend, databases, and full-stack products.**
 
-> Quiet work. Clear results. No noise.
+<sub>Quiet work. Clear results. No noise.</sub>
 
 </div>
 
@@ -14,40 +16,67 @@
 
 ### About
 
-I'm **Supriyo Tandi** (`@Supriyo247`), a Software Development Engineer focused on **backend systems, databases, and full-stack products — built from scratch, not tutorial clones**.
+I'm **Supriyo Tandi**, a Software Development Engineer focused on **backend systems, concurrency, databases, and full-stack development**.
 
-Currently leading **Phase 8 — final model training** for SIH26142, a trustworthy super-resolution project for Sentinel-2 satellite imagery, where the goal isn't just sharper images — it's knowing when to trust the reconstruction.
+I build projects end to end — API, database design, locking and race-condition handling, frontend, Docker, and documentation — and I care about whether a system holds up under real use, not just whether it demos well.
 
-**Open to:** SDE internships and entry-level roles
+**Open to:** SDE internships and entry-level Software Development Engineer roles
 
 ---
 
 ### Featured Work
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| **[SIH26142 — Satellite Super-Resolution](https://github.com/rahulbora-45/capstone-project)** | Enhances 10 m Sentinel-2 imagery 2× while preserving spectral & geographic consistency, with uncertainty-aware validation. Phase 7: **31.09 dB PSNR / 0.858 SSIM**. Phase 8: final 10-epoch training. | Python, PyTorch, CNN, Sentinel-2 |
-| **[Vector-DB 2.0](https://github.com/Supriyo247/Vector-DB-2.0)** | Vector database built from scratch in C++17 — HNSW, KD-Tree & Brute Force search, 3 distance metrics, RAG over documents with local LLM. React dashboard, PostgreSQL, Docker, CI. 25 GoogleTest tests. | C++17, React + TypeScript, PostgreSQL, Docker, Ollama |
-| **[Loan Approval Prediction](https://github.com/Supriyo247/Loan-Approval)** | Predicts loan approval from financial & credit data. Compared Logistic Regression, Decision Tree & Random Forest with ROC-AUC, confusion matrices & feature importance — Credit History was the strongest signal. | Python, scikit-learn, Pandas |
-| **[findoc-extractor](https://github.com/Supriyo247/findoc-extractor)** | ML-powered financial document extraction system. | Python, ML |
+#### [BookIt — Experience Booking Platform](https://github.com/Supriyo247/Booking-IT)
+Full-stack booking platform for adventure experiences across India, built around one hard problem: **preventing double-booking under concurrency**.
+
+- Mutex-based locking + database-level booking locks, with automatic expired-lock cleanup
+- Real-time slot availability, promo-code validation, booking confirmation and PDF receipts
+- Lock metrics for monitoring contention and performance
+
+`Next.js 15` · `TypeScript` · `Node.js` · `Express` · `PostgreSQL` · `Prisma` · `Tailwind CSS`
+
+#### [Vector-DB 2.0](https://github.com/Supriyo247/Vector-DB-2.0)
+Vector database **built from scratch in C++17** — HNSW, KD-Tree and brute-force search across three distance metrics, with a RAG pipeline over documents using a local LLM.
+
+- React dashboard, PostgreSQL persistence, Docker Compose, CI and monitoring
+- 25 GoogleTest tests, benchmark harness for latency and Recall@K
+
+`C++17` · `React + TypeScript` · `PostgreSQL` · `Docker` · `Ollama`
+
+#### [SIH26142 — Satellite Super-Resolution](https://github.com/rahulbora-45/capstone-project)
+Trustworthy deep-learning super-resolution of 10 m Sentinel-2 imagery, preserving spectral and geographic consistency with uncertainty-aware validation.
+
+- Phase 7 result: **31.09 dB PSNR / 0.858 SSIM** · Phase 8: final model training
+
+`Python` · `PyTorch` · `CNN` · `Sentinel-2`
+
+#### [Loan Approval Prediction](https://github.com/Supriyo247/Loan-Approval)
+ML classification predicting loan approval from financial and credit data, with model comparison and explainability.
+
+- Logistic Regression vs Decision Tree vs Random Forest — ROC-AUC, confusion matrices, feature importance
+
+`Python` · `scikit-learn` · `Pandas`
 
 ---
 
-### Stack
+### Tech Stack
 
-**Languages:** C++ · Python · Java · JavaScript / TypeScript · SQL
-**Systems & Backend:** PostgreSQL · Docker · Git & GitHub Actions · REST APIs
-**Web:** React + TypeScript · HTML / CSS
-**ML:** PyTorch · scikit-learn · Pandas · NumPy · Computer Vision
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | C++ · Python · Java · TypeScript / JavaScript · SQL |
+| **Backend** | Node.js · Express · REST APIs · Prisma |
+| **Frontend** | Next.js · React · Tailwind CSS · HTML / CSS |
+| **Database & DevOps** | PostgreSQL · Docker · Git · GitHub Actions |
+| **ML** | PyTorch · scikit-learn · Pandas · NumPy |
 
 ---
 
-### Stats
+### GitHub Stats
 
 <div align="center">
 
-![Supriyo's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Supriyo247&theme=dark)
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Supriyo247&theme=dark)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Supriyo247&theme=dark)
+![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Supriyo247&theme=dark)
 
 </div>
 
@@ -55,9 +84,9 @@ Currently leading **Phase 8 — final model training** for SIH26142, a trustwort
 
 ### Currently
 
-- 🔭 Final training — SIH26142 Phase 8
-- 🌱 Deepening: system design, databases, and RAG systems
-- 🎯 Focus: shipping finished, documented projects — not tutorial clones
+- Building full-stack systems with a focus on concurrency and database design
+- Deepening system design, DSA, and backend engineering
+- Shipping finished, documented projects — not tutorial clones
 
 ---
 
@@ -67,5 +96,6 @@ Currently leading **Phase 8 — final model training** for SIH26142, a trustwort
 
 [GitHub](https://github.com/Supriyo247) · [LinkedIn](https://www.linkedin.com/in/supriyo-tandi/)
 
+<sub>Matte black. Crimson radar. Gotham discipline, Hell's Kitchen focus.</sub>
 
 </div>
