@@ -26,36 +26,23 @@ I build projects end to end — API, database design, locking and race-condition
 
 ### Featured Work
 
-#### [BookIt — Experience Booking Platform](https://github.com/Supriyo247/Booking-IT)
-Full-stack booking platform for adventure experiences across India, built around one hard problem: **preventing double-booking under concurrency**.
+<div align="center">
 
-- Mutex-based locking + database-level booking locks, with automatic expired-lock cleanup
-- Real-time slot availability, promo-code validation, booking confirmation and PDF receipts
-- Lock metrics for monitoring contention and performance
+<a href="https://github.com/Supriyo247/Booking-IT"><img src="assets/project-bookit.svg" width="49%" alt="BookIt — Experience Booking Platform" /></a>
+<a href="https://github.com/Supriyo247/Vector-DB-2.0"><img src="assets/project-vectordb.svg" width="49%" alt="Vector-DB 2.0" /></a>
 
-`Next.js 15` · `TypeScript` · `Node.js` · `Express` · `PostgreSQL` · `Prisma` · `Tailwind CSS`
+<a href="https://github.com/rahulbora-45/capstone-project"><img src="assets/project-sih.svg" width="49%" alt="SIH26142 — Satellite Super-Resolution" /></a>
+<a href="https://github.com/Supriyo247/Loan-Approval"><img src="assets/project-loan.svg" width="49%" alt="Loan Approval Prediction" /></a>
 
-#### [Vector-DB 2.0](https://github.com/Supriyo247/Vector-DB-2.0)
-Vector database **built from scratch in C++17** — HNSW, KD-Tree and brute-force search across three distance metrics, with a RAG pipeline over documents using a local LLM.
+</div>
 
-- React dashboard, PostgreSQL persistence, Docker Compose, CI and monitoring
-- 25 GoogleTest tests, benchmark harness for latency and Recall@K
+**[BookIt](https://github.com/Supriyo247/Booking-IT)** — Full-stack experience booking platform. Mutex-based locking and database-level booking locks prevent double-booking, with real-time slot availability, promo codes, and PDF receipts. `Next.js 15 · TypeScript · Express · PostgreSQL · Prisma`
 
-`C++17` · `React + TypeScript` · `PostgreSQL` · `Docker` · `Ollama`
+**[Vector-DB 2.0](https://github.com/Supriyo247/Vector-DB-2.0)** — Vector database built from scratch in C++17: HNSW, KD-Tree and brute-force search, RAG over documents with a local LLM, React dashboard, Docker, CI, and 25 GoogleTest tests. `C++17 · React · PostgreSQL · Docker`
 
-#### [SIH26142 — Satellite Super-Resolution](https://github.com/rahulbora-45/capstone-project)
-Trustworthy deep-learning super-resolution of 10 m Sentinel-2 imagery, preserving spectral and geographic consistency with uncertainty-aware validation.
+**[SIH26142](https://github.com/rahulbora-45/capstone-project)** — Trustworthy super-resolution of 10 m Sentinel-2 satellite imagery with uncertainty-aware validation. Phase 7: **31.09 dB PSNR / 0.858 SSIM**. `Python · PyTorch`
 
-- Phase 7 result: **31.09 dB PSNR / 0.858 SSIM** · Phase 8: final model training
-
-`Python` · `PyTorch` · `CNN` · `Sentinel-2`
-
-#### [Loan Approval Prediction](https://github.com/Supriyo247/Loan-Approval)
-ML classification predicting loan approval from financial and credit data, with model comparison and explainability.
-
-- Logistic Regression vs Decision Tree vs Random Forest — ROC-AUC, confusion matrices, feature importance
-
-`Python` · `scikit-learn` · `Pandas`
+**[Loan Approval](https://github.com/Supriyo247/Loan-Approval)** — ML classification with model comparison, ROC-AUC, and feature importance. `Python · scikit-learn`
 
 ---
 
@@ -71,9 +58,11 @@ ML classification predicting loan approval from financial and credit data, with 
 
 ---
 
-### GitHub Stats
+### Activity
 
 <div align="center">
+
+![Activity skyline — each tower is a week of GitHub activity](assets/activity-skyline.svg)
 
 ![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Supriyo247&theme=dark)
 ![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Supriyo247&theme=dark)

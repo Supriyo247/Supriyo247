@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="240" viewBox="0 0 780 240" role="img" aria-label="Vector-DB 2.0">
+<title>Vector-DB 2.0</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141416"/><stop offset="1" stop-color="#080809"/></linearGradient>
+<style>
+.k{font-family:'Segoe UI',Inter,Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:4px;fill:#C9A227}
+.t{font-family:Georgia,serif;font-size:31px;font-weight:600;letter-spacing:1px;fill:#F2EDE6}
+.sub{font-family:'Segoe UI',Inter,Arial,sans-serif;font-size:15.5px;fill:#A7A7AD}
+.st{font-family:'Segoe UI',Inter,Arial,sans-serif;font-size:12.5px;letter-spacing:1.6px;fill:#77777F}
+.pulse{animation:p 3.6s ease-in-out infinite}@keyframes p{0%,100%{opacity:.45}50%{opacity:1}}
+.draw{stroke-dasharray:520;stroke-dashoffset:520;animation:d 5s ease-in-out infinite}@keyframes d{0%{stroke-dashoffset:520}55%,100%{stroke-dashoffset:0}}
+.ring{transform-origin:668px 76px;animation:r 4.6s ease-out infinite}@keyframes r{0%{opacity:.7;transform:scale(.35)}100%{opacity:0;transform:scale(1.25)}}
+</style></defs>
+<rect width="780" height="240" rx="16" fill="url(#bg)"/>
+<rect x="1" y="1" width="778" height="238" rx="16" fill="none" stroke="#26262B"/>
+<rect x="0" y="0" width="5" height="240" fill="#C9A227"/>
+<circle class="ring" cx="668" cy="76" r="54" fill="none" stroke="#C9A227" stroke-width="1.5"/>
+<circle cx="668" cy="76" r="54" fill="none" stroke="#C9A227" stroke-opacity=".28"/>
+<text x="668" y="92" text-anchor="middle" font-size="38" fill="#C9A227" class="pulse">⬡</text>
+<text class="k" x="42" y="48">SYSTEMS · C++17</text>
+<text class="t" x="42" y="88">Vector-DB 2.0</text>
+<text class="sub" x="42" y="118">Vector database built from scratch — HNSW,</text><text class="sub" x="42" y="142">KD-Tree search and a local-LLM RAG pipeline.</text>
+<path class="draw" d="M42,196 H360 L378,196 L390,178 L406,210 L418,196 H560" fill="none" stroke="#C9A227" stroke-width="2" stroke-linejoin="round"/>
+<text class="st" x="42" y="224">C++17 · REACT · POSTGRESQL · DOCKER · OLLAMA</text>
+</svg>
