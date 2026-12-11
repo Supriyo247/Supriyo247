@@ -1,6 +1,6 @@
 <div align="center">
 
-![Supriyo Tandi — Matte Dark Banner](banner.png)
+![Supriyo Tandi — Matte Dark Banner](banner.svg)
 
 # Supriyo Tandi
 
